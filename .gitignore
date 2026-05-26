@@ -1,0 +1,52 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables (API keys)
+.env
+.env.local
+.env.production
+.env.*
+
+# Sensitive key files
+backend/token.txt
+token.txt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Private documentation (do not share)
+code_explainer.md
+AI_Bedtime_Story_Generator_Copilot_Prompt.md
+
+# Database
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (frontend)
+node_modules/
+.next/
+out/
+
+# Logs
+*.log
